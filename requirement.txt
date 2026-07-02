@@ -1,0 +1,13 @@
+langchain
+ipykernel
+python-dotenv
+langchain_community
+pypdf
+bs4
+arxiv
+wikipedia
+pymupdf
+langchain-text-splitters
+langchain-openai
+faiss-cpu
+streamlit
